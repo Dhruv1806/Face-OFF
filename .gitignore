@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+.venv/
+env/
+env1/
+env2/
+SAM2/env*/
+sam2/env*/
+
+# temp files
+*.mp4
+*.jpg
+*.png
+
+# Deep Learning weights
+*.pt
+*.pth
+*.onnx
+sam2/frames/
+sam2/output/
+backend/outputs/
+backend/uploads/
+
+# Node
+node_modules/
+dist/
+.env
+
+# MacOS
+.DS_Store
